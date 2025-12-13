@@ -86,9 +86,9 @@ export default function AboutPage() {
             <div className="mt-4 space-y-6">
               <div>
                 <div className="flex items-center gap-2 font-medium text-gray-900 dark:text-gray-100">
-                  <Image src="/images/about/ai4city.jpg" alt="AI4City Lab" width={20} height={20} className="h-5 w-5 rounded-sm object-cover" />
+                  <Image src="/images/about/ai4city.jpg" alt="AI4DCity Lab" width={20} height={20} className="h-5 w-5 rounded-sm object-cover" />
                   <span>
-                    <Link href="https://wufan-zhao.github.io/group/">AI4City Lab</Link>, <Link href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology-Guangzhou</Link>,
+                    <Link href="http://ai4dcity.com/">AI4DCity Lab</Link>, <Link href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology-Guangzhou</Link>,
                     China · Research Assistant
                   </span>
                 </div>

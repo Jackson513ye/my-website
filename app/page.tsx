@@ -75,7 +75,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div className="group relative h-80 cursor-pointer lg:h-110" onClick={handleImageClick}>
-              <Image src="/images/home/me.jpg" alt="Hongyu Ye" fill className="rounded-lg object-cover grayscale transition-all duration-500 ease-in-out group-hover:grayscale-0" />
+              <Image src="/images/home/me.jpg" alt="Hongyu Ye" fill className="rounded-lg object-cover" />
               {/* Overlay */}
               <div
                 className={`bg-opacity-60 absolute inset-0 flex items-center justify-center rounded-lg bg-black transition-opacity duration-300 ${showOverlay ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
