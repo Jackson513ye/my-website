@@ -30,13 +30,9 @@ export default function AboutPage() {
             <div className="mt-3 grid items-center gap-6 md:grid-cols-5">
               <div className="md:col-span-3">
                 <p className="text-gray-700 dark:text-gray-300">
-<<<<<<< Updated upstream
-                  My research interests span 3D city modeling and simulation, built environment analysis, and social sensing for urban mobility behavior analysis. Recently, I have worked on studies about how urban form and vegetation influence thermal comfort, and how natural language interfaces can make 3D scan data more accessible.
-=======
-                  I study how urban form and vegetation influence thermal comfort and human mobility, and how natural language interfaces can make 3D spatial data more accessible. Recently, I have
-                  worked on teacher–student pipelines that combine ENVI-met simulations and explainable ML to derive design-ready guidance for street-tree configurations, and on a Spatial LLM that
-                  maps natural language to spatial reasoning on indoor point clouds.
->>>>>>> Stashed changes
+                  My research interests span 3D city modeling and simulation, built environment analysis, and social sensing for urban mobility behavior analysis. Recently, I have worked on
+                  teacher–student pipelines that combine ENVI-met simulations and explainable ML to derive design-ready guidance for street-tree configurations, and on a Spatial LLM that maps
+                  natural language to spatial reasoning on indoor point clouds.
                 </p>
               </div>
               <div className="md:col-span-2">
@@ -92,15 +88,9 @@ export default function AboutPage() {
             <div className="mt-4 space-y-6">
               <div>
                 <div className="flex items-center gap-2 font-medium text-gray-900 dark:text-gray-100">
-<<<<<<< Updated upstream
                   <Image src="/images/about/ai4city.jpg" alt="AI4DCity Lab" width={20} height={20} className="h-5 w-5 rounded-sm object-cover" />
                   <span>
                     <Link href="http://ai4dcity.com/">AI4DCity Lab</Link>, <Link href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology-Guangzhou</Link>,
-=======
-                  <Image src="/images/about/ai4city.jpg" alt="AI4City Lab" width={20} height={20} className="h-5 w-5 rounded-sm object-cover" />
-                  <span>
-                    <Link href="https://wufan-zhao.github.io/group/">AI4City Lab</Link>, <Link href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology-Guangzhou</Link>,
->>>>>>> Stashed changes
                     China · Research Assistant
                   </span>
                 </div>
