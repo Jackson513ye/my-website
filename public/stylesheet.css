@@ -352,27 +352,6 @@ a:focus-visible {
   object-fit: cover;
 }
 
-.entries {
-  list-style: none;
-  margin: 12px 0 0;
-  padding: 0;
-}
-
-.entries li {
-  display: flex;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.entries li + li {
-  margin-top: 8px;
-}
-
-.entries .years {
-  flex: none;
-  color: var(--text-muted);
-}
-
 /* Project detail pages */
 .article {
   max-width: 720px;
