@@ -16,7 +16,7 @@
     <link rel="icon" href="/favicons/favicon.ico" sizes="any">
     <link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg">
     <link rel="apple-touch-icon" href="/favicons/apple-touch-icon.png">
-    <link rel="stylesheet" href="/stylesheet.css">
+    <link rel="stylesheet" href="/stylesheet.css?v=2">
   </head>
 
   <body>
@@ -53,7 +53,7 @@
       </section>
 
       <section class="papers">
-      <article class="paper highlighted">
+      <article class="paper">
         <div class="paper-media">
           <div class="one">
             <div class="two"><img src="/images/research/tree-model.jpg" alt="" width="160" height="160"></div>
@@ -114,37 +114,21 @@
       </section>
 
       <section class="section-header">
-        <h2>Miscellanea</h2>
+        <h2>Education</h2>
+        <ul class="entries">
+          <li><span>PhD, <a href="https://www.ipf.kit.edu/">Karlsruhe Institute of Technology</a> and <a href="https://www.unimelb.edu.au/">The University of Melbourne</a> (joint degree)</span></li>
+          <li><span>MSc Geomatics, <a href="https://www.tudelft.nl/en/">Delft University of Technology</a> (<a href="/files/coursework.pdf">course reports</a>)</span><span class="years">2024–2026</span></li>
+          <li><span>BSc Geographical Sciences, <a href="https://www.snnu.edu.cn/">Shaanxi Normal University</a></span><span class="years">2020–2024</span></li>
+        </ul>
       </section>
 
-      <section class="misc">
-      <div class="misc-row">
-        <div class="misc-badge"><div class="colored-box" style="background-color: #fcb97d;"><h2>Education</h2></div></div>
-        <div class="misc-links">
-          <div>PhD, <a href="https://www.ipf.kit.edu/">Karlsruhe Institute of Technology</a> and <a href="https://www.unimelb.edu.au/">The University of Melbourne</a> (joint degree)</div>
-          <div>MSc Geomatics, <a href="https://www.tudelft.nl/en/">Delft University of Technology</a>, 2024–2026</div>
-          <div>BSc Geographical Sciences, <a href="https://www.snnu.edu.cn/">Shaanxi Normal University</a>, 2020–2024</div>
-        </div>
-      </div>
-      <div class="misc-row">
-        <div class="misc-badge"><div class="colored-box" style="background-color: #aaba9e;"><h2>Experience</h2></div></div>
-        <div class="misc-links">
-          <div>Research Assistant, <a href="https://www.ai4dcity.com/">AI4DCity Lab</a>, HKUST(GZ), 2025–2026</div>
-          <div>Research Assistant with <a href="https://myweb.cuhk.edu.cn/shuliluo/Home/Index">Shuli Luo</a>, CUHK-Shenzhen, 2024</div>
-        </div>
-      </div>
-      <div class="misc-row">
-        <div class="misc-badge"><div class="colored-box" style="background-color: #c6b89e;"><h2>Service</h2></div></div>
-        <div class="misc-links">
-          <div>Social Media Manager, <a href="https://www.geostudelft.nl/">GEOS</a>, the student association of TU Delft Geomatics, 2025–2026</div>
-        </div>
-      </div>
-      <div class="misc-row">
-        <div class="misc-badge"><div class="colored-box" style="background-color: #edd892;"><h2>Coursework</h2></div></div>
-        <div class="misc-links">
-          <div><a href="/files/coursework.pdf">Reports on camera calibration, two-view reconstruction, SfM and point cloud analysis</a></div>
-        </div>
-      </div>
+      <section class="section-header">
+        <h2>Experience</h2>
+        <ul class="entries">
+          <li><span>Research Assistant, <a href="https://www.ai4dcity.com/">AI4DCity Lab</a>, HKUST(GZ)</span><span class="years">2025–2026</span></li>
+          <li><span>Social Media Manager, <a href="https://www.geostudelft.nl/">GEOS</a>, the student association of TU Delft Geomatics</span><span class="years">2025–2026</span></li>
+          <li><span>Research Assistant with <a href="https://myweb.cuhk.edu.cn/shuliluo/Home/Index">Shuli Luo</a>, CUHK-Shenzhen</span><span class="years">2024</span></li>
+        </ul>
       </section>
 
       <footer class="site-footer">
@@ -155,6 +139,13 @@
     </main>
 
     <script>
+      // Touch screens have no hover: tap the photo to show the quote, tap again or elsewhere to hide it.
+      var photo = document.querySelector('.bio-photo figure');
+      document.addEventListener('click', function(event) {
+        if (window.matchMedia('(hover: hover)').matches) return;
+        photo.classList.toggle('show-quote', photo.contains(event.target) && !photo.classList.contains('show-quote'));
+      });
+
       document.querySelectorAll('.paper').forEach(function(card) {
         var thumb = card.querySelector('.one');
         if (!thumb) return;

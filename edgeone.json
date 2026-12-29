@@ -13,10 +13,12 @@
     {"source": "/projects/post-covid-cities", "destination": "/files/postcovidcities.pdf", "statusCode": 302}
   ],
   "headers": [
-    {"source": "/files/metric3dstreettrees.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}]},
-    {"source": "/files/multilod.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}]},
-    {"source": "/files/mediavisibility.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}]},
-    {"source": "/files/postcovidcities.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}]},
-    {"source": "/files/HongyuYe_CV.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}]}
+    {"source": "/files/metric3dstreettrees.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}, {"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]},
+    {"source": "/files/multilod.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}, {"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]},
+    {"source": "/files/mediavisibility.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}, {"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]},
+    {"source": "/files/postcovidcities.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}, {"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]},
+    {"source": "/files/HongyuYe_CV.pdf", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}, {"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]},
+    {"source": "/files/coursework.pdf", "headers": [{"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]},
+    {"source": "/stylesheet.css", "headers": [{"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]}
   ]
 }

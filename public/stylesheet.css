@@ -125,10 +125,6 @@ h2 {
   padding: 16px;
 }
 
-.highlight {
-  background-color: var(--highlight-bg);
-}
-
 .papers {
   display: flex;
   flex-direction: column;
@@ -136,28 +132,18 @@ h2 {
   margin-top: 10px;
 }
 
-.paper,
-.misc-row {
+.paper {
   display: grid;
   grid-template-columns: 192px minmax(0, 1fr);
   align-items: center;
+  transition: background-color 0.2s ease-in-out;
 }
 
-.paper.highlighted {
-  background-color: var(--highlight-bg);
-}
-
-.paper-media,
-.misc-badge {
+.paper-media {
   padding: 16px;
 }
 
-.misc-badge {
-  text-align: center;
-}
-
-.paper-info,
-.misc-links {
+.paper-info {
   padding: 8px;
 }
 
@@ -226,22 +212,23 @@ h2 {
 }
 
 @media (hover: hover) {
+  .paper:hover {
+    background-color: var(--highlight-bg);
+  }
+
   .paper:hover > .paper-media > .one > .two {
     opacity: 1;
     pointer-events: auto;
   }
 }
 
+.paper.hover-active {
+  background-color: var(--highlight-bg);
+}
+
 .paper.hover-active > .paper-media > .one > .two {
   opacity: 1;
   pointer-events: auto;
-}
-
-.colored-box {
-  color: var(--text);
-  padding: 20px;
-  display: inline-block;
-  border-radius: 10px;
 }
 
 .site-footer {
@@ -281,18 +268,15 @@ h2 {
     font-size: 28px;
   }
 
-  .paper,
-  .misc-row {
+  .paper {
     grid-template-columns: 124px minmax(0, 1fr);
   }
 
-  .paper-media,
-  .misc-badge {
+  .paper-media {
     padding: 12px 8px 12px 12px;
   }
 
-  .paper-info,
-  .misc-links {
+  .paper-info {
     padding: 10px 12px 10px 6px;
   }
 
@@ -305,15 +289,6 @@ h2 {
   .one-short,
   .one-short .two {
     height: 78px;
-  }
-
-  .colored-box {
-    padding: 12px 8px;
-    width: 104px;
-  }
-
-  .colored-box h2 {
-    font-size: 15px;
   }
 
   .site-footer {
@@ -355,9 +330,20 @@ a:focus-visible {
   font-size: 13px;
 }
 
-.bio-photo figure:hover figcaption,
-.bio-photo figure:focus figcaption {
+/* Not :focus, which a mouse click also triggers and which would keep the quote on screen. */
+.bio-photo figure:focus-visible figcaption,
+.bio-photo figure.show-quote figcaption {
   opacity: 1;
+}
+
+@media (hover: hover) {
+  .bio-photo figure:hover figcaption {
+    opacity: 1;
+  }
+}
+
+.bio-photo figure:focus {
+  outline: none;
 }
 
 .one-short img,
@@ -366,8 +352,25 @@ a:focus-visible {
   object-fit: cover;
 }
 
-.misc-links > div + div {
-  margin-top: 4px;
+.entries {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+
+.entries li {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.entries li + li {
+  margin-top: 8px;
+}
+
+.entries .years {
+  flex: none;
+  color: var(--text-muted);
 }
 
 /* Project detail pages */
