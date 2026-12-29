@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Hongyu Ye</title>
+    <meta name="author" content="Hongyu Ye">
+    <meta name="description" content="Hongyu Ye is a PhD researcher at KIT and the University of Melbourne working on 3D reconstruction from street view images and LiDAR, and on urban simulation.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="canonical" href="https://www.redfish.space/">
+    <meta property="og:title" content="Hongyu Ye">
+    <meta property="og:description" content="Hongyu Ye is a PhD researcher at KIT and the University of Melbourne working on 3D reconstruction from street view images and LiDAR, and on urban simulation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.redfish.space/">
+    <meta property="og:image" content="https://www.redfish.space/images/home/me-square.jpg">
+    <link rel="icon" href="/favicons/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg">
+    <link rel="apple-touch-icon" href="/favicons/apple-touch-icon.png">
+    <link rel="stylesheet" href="/stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Hongyu Ye</h1>
+          <p>
+            I'm a PhD researcher at <a href="https://www.ipf.kit.edu/">KIT</a> and the <a href="https://www.unimelb.edu.au/">University of Melbourne</a>, advised by Susanne Benz and Wenyan Wu in the <a href="https://c4land.earth/">C4LaNd</a> research training group. I reconstruct 3D models from street view images and LiDAR, and use them to simulate urban environments.
+          </p>
+          <p>
+            Previously, I received my MSc in Geomatics from <a href="https://www.tudelft.nl/en/">TU Delft</a> (cum laude) and was a research assistant with <a href="https://wufan-zhao.github.io/">Wufan Zhao</a> in the <a href="https://www.ai4dcity.com/">AI4DCity Lab</a> at HKUST(GZ).
+          </p>
+          <p class="bio-links">
+            <a href="mailto:jackson513ye@qq.com">Email</a> &nbsp;/&nbsp;
+            <a href="/files/HongyuYe_CV.pdf">CV</a> &nbsp;/&nbsp;
+            <a href="https://github.com/Jackson513ye">GitHub</a> &nbsp;/&nbsp;
+            <a href="https://nl.linkedin.com/in/hongyu-ye-9a4a16326">LinkedIn</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <figure tabindex="0">
+            <img src="/images/home/me-square.jpg" alt="Hongyu Ye" width="405" height="405">
+            <figcaption lang="zh-CN"><span>鲦鱼出游从容，<br>是鱼之乐也。</span><small>庄子《秋水》</small></figcaption>
+          </figure>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I'm interested in 3D computer vision, LiDAR and urban simulation. Most of my work turns images and point clouds of cities into 3D models that can be measured and simulated.
+        </p>
+      </section>
+
+      <section class="papers">
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two"><img src="/images/research/tree-model.jpg" alt="" width="160" height="160"></div>
+            <img src="/images/research/tree-photo.jpg" alt="Street view photo of a street tree in Munich" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">MVTree3D: Generating Metric 3D Street Tree Assets from Multiview Street View Imagery for Urban Thermal Simulation</span>
+          <div class="paper-authors"><strong>H. Ye</strong>, <span class="author">Z. Yuan</span>, <span class="author">Y. Yang</span>, <a href="https://wufan-zhao.github.io/">W. Zhao</a>, <span class="author">S. Dai</span></div>
+          <div class="paper-venue">Under review at <em>Sustainable Cities and Society</em></div>
+          <p class="paper-desc">Turns street view photos into metric 3D street trees. Known camera poses set the scale and position, a multiview generative model produces the crown, and the trees feed directly into urban thermal simulation.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one one-short">
+            <div class="two"><img src="/images/research/wind-risk.jpg" alt="" width="160" height="120"></div>
+            <img src="/images/research/wind-mesh.jpg" alt="Tree crown meshes between buildings in a wind simulation model of The Hague" width="160" height="120">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://repository.tudelft.nl/record/uuid:7c6cabb3-a5a9-43d4-b710-75ed3075b4c3" class="papertitle">A Transferable, LiDAR-Driven Framework for Storm-Event Risk of Wind Damage to Individual Urban Trees</a>
+          <div class="paper-authors"><strong>H. Ye</strong>, supervised by Azarakhsh Rafiee and Xuanchen Zhou</div>
+          <div class="paper-venue">MSc thesis, <em>TU Delft</em>, 2026</div>
+          <div class="paper-links"><a href="https://repository.tudelft.nl/record/uuid:7c6cabb3-a5a9-43d4-b710-75ed3075b4c3">thesis</a></div>
+          <p class="paper-desc">Segments individual trees from airborne LiDAR, simulates the wind around them with OpenFOAM, and estimates which ones would snap or overturn in a storm. Tested on three neighbourhoods in The Hague with weather data from Storm Poly.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one one-short">
+            <div class="two"><video muted loop playsinline preload="none"><source src="/images/research/spatial-llm.mp4" type="video/mp4"></video></div>
+            <img src="/images/research/spatial-llm.jpg" alt="Segmented point cloud of a house" width="160" height="120">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="/projects/spatial-llm-3d-scans" class="papertitle">Spatial LLM: Bridging the Gap Between Natural Language and 3D Scans</a>
+          <div class="paper-authors">Group project, technical manager: <strong>H. Ye</strong></div>
+          <div class="paper-venue">Synthesis Project, <em>TU Delft</em>, 2025</div>
+          <div class="paper-links"><a href="/projects/spatial-llm-3d-scans">project page</a> / <a href="https://resolver.tudelft.nl/uuid:517f4f0a-b031-4a57-a416-760ac7adf2fe">report</a> / <a href="https://github.com/Jackson513ye/LM2PCG">LM2PCG code</a> / <a href="https://github.com/segher2/SpatiaLLM">system code</a></div>
+          <p class="paper-desc">Answers questions about a scanned building in plain language. I built LM2PCG, the C++ library that segments, reconstructs and measures the point clouds, and the step that links a click in a panorama to an object in 3D.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one one-short">
+            <div class="two"><img src="/images/research/heritage-sparse.jpg" alt="" width="160" height="120"></div>
+            <img src="/images/research/heritage-dense.jpg" alt="Map of news coverage of World Heritage cities, 2020 to 2021" width="160" height="120">
+          </div>
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Sensing the Media Visibility of World Heritage Cities and Sites: A Spatiotemporal Analysis across News Categories</span>
+          <div class="paper-authors"><strong>H. Ye</strong>, <a href="https://research.tudelft.nl/en/persons/n-bai/">N. Bai</a>, <span class="author">C. Jin</span>, <span class="author">X. Fang</span>, <span class="author">T. Cheng</span></div>
+          <div class="paper-venue">Under review at <em>Transactions in Urban Data, Science, and Technology</em></div>
+          <p class="paper-desc">Links English-language news articles to World Heritage sites to see which places get covered, by whose media, and for what reasons.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Miscellanea</h2>
+      </section>
+
+      <section class="misc">
+      <div class="misc-row">
+        <div class="misc-badge"><div class="colored-box" style="background-color: #fcb97d;"><h2>Education</h2></div></div>
+        <div class="misc-links">
+          <div>PhD, <a href="https://www.ipf.kit.edu/">Karlsruhe Institute of Technology</a> and <a href="https://www.unimelb.edu.au/">The University of Melbourne</a> (joint degree)</div>
+          <div>MSc Geomatics, <a href="https://www.tudelft.nl/en/">Delft University of Technology</a>, 2024–2026</div>
+          <div>BSc Geographical Sciences, <a href="https://www.snnu.edu.cn/">Shaanxi Normal University</a>, 2020–2024</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge"><div class="colored-box" style="background-color: #aaba9e;"><h2>Experience</h2></div></div>
+        <div class="misc-links">
+          <div>Research Assistant, <a href="https://www.ai4dcity.com/">AI4DCity Lab</a>, HKUST(GZ), 2025–2026</div>
+          <div>Research Assistant with <a href="https://myweb.cuhk.edu.cn/shuliluo/Home/Index">Shuli Luo</a>, CUHK-Shenzhen, 2024</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge"><div class="colored-box" style="background-color: #c6b89e;"><h2>Service</h2></div></div>
+        <div class="misc-links">
+          <div>Social Media Manager, <a href="https://www.geostudelft.nl/">GEOS</a>, the student association of TU Delft Geomatics, 2025–2026</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge"><div class="colored-box" style="background-color: #edd892;"><h2>Coursework</h2></div></div>
+        <div class="misc-links">
+          <div><a href="/files/coursework.pdf">Reports on camera calibration, two-view reconstruction, SfM and point cloud analysis</a></div>
+        </div>
+      </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Street view imagery © Google. Website template by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var video = thumb.querySelector('.two video');
+        if (video && window.matchMedia('(hover: hover)').matches) {
+          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
+          card.addEventListener('mouseleave', function() { video.pause(); });
+        }
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
+            other.classList.remove('hover-active');
+            var ov = other.querySelector('.two video');
+            if (ov) ov.pause();
+          });
+          if (active) {
+            card.classList.add('hover-active');
+            if (video) video.play().catch(function() {});
+          }
+        }, {passive: true});
+      });
+    </script>
+  </body>
+</html>

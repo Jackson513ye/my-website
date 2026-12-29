@@ -1,1 +1,5 @@
 node_modules
+.next
+.contentlayer
+.venv
+.DS_Store

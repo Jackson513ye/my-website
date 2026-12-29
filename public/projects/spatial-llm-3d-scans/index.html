@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Spatial LLM: Bridging the Gap Between Natural Language and 3D Scans</title>
+    <meta name="author" content="Hongyu Ye">
+    <meta name="description" content="A TU Delft Synthesis Project that lets people ask questions about a scanned building in plain language.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="canonical" href="https://www.redfish.space/projects/spatial-llm-3d-scans">
+    <meta property="og:title" content="Spatial LLM: Bridging the Gap Between Natural Language and 3D Scans">
+    <meta property="og:description" content="A TU Delft Synthesis Project that lets people ask questions about a scanned building in plain language.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.redfish.space/projects/spatial-llm-3d-scans">
+    <meta property="og:image" content="https://www.redfish.space/images/home/me-square.jpg">
+    <link rel="icon" href="/favicons/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg">
+    <link rel="apple-touch-icon" href="/favicons/apple-touch-icon.png">
+    <link rel="stylesheet" href="/stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page article">
+      <p><a href="/">Hongyu Ye</a></p>
+      <h1>Spatial LLM: Bridging the Gap Between Natural Language and 3D Scans</h1>
+      <p>
+        Synthesis Project, MSc Geomatics, TU Delft, September to November 2025. Group project supervised by Liangliang Nan and Shayan Nikoohemat, with scans from ScanPlan. I was the technical manager.
+      </p>
+      <p>
+        <a href="https://resolver.tudelft.nl/uuid:517f4f0a-b031-4a57-a416-760ac7adf2fe">Report</a> / <a href="https://github.com/Jackson513ye/LM2PCG">LM2PCG code</a> / <a href="https://github.com/segher2/SpatiaLLM">System code</a>
+      </p>
+
+      <figure>
+        <video controls preload="metadata" src="/videos/spatial-llm/querydemo.mp4" width="1512" height="982"></video>
+        <figcaption>Asking about colour, volume, distance and room size in a scanned house</figcaption>
+      </figure>
+
+      <p>
+        Laser scans of buildings hold a lot of information, but getting an answer out of them takes specialist software. We built a system that takes a question such as "What would it cost to paint the walls of the kitchen?", finds the right rooms and objects, measures them, and writes an answer. It can also open the objects in a 3D viewer.
+      </p>
+
+      <h2>How it works</h2>
+      <p>
+        The input is a scan of the building with panoramic images. We first split it into rooms and objects, and store what we know about each one in a database. When a question comes in, a language model decides which rooms it concerns, reads their data, calls a geometric tool if something has to be measured, and writes the answer.
+      </p>
+      <figure><img src="/images/projects/spatial-llm/PCGflowchart.png" alt="From point clouds to structured output" loading="lazy"><figcaption>From point clouds to structured output</figcaption></figure>
+
+      <h2>Point cloud processing</h2>
+      <p>
+        I wrote LM2PCG, the C++17 library behind the geometric tools. It separates objects with Fast Euclidean Clustering and gives each one the smallest upright bounding box, found with a convex hull and rotating calipers. Objects are turned into meshes with Poisson reconstruction. If the result fails a quality check, the library falls back to Advancing Front.
+      </p>
+      <p>
+        Volume comes from signed tetrahedra when the mesh is closed, and from an adaptive voxel grid when it is not. Results are returned as JSON so that the language model can use them directly.
+      </p>
+      <div class="pair">
+      <figure><img src="/images/projects/spatial-llm/chair1.png" alt="Chairs separated by clustering, one colour each" loading="lazy"><figcaption>Chairs separated by clustering, one colour each</figcaption></figure>
+      <figure><img src="/images/projects/spatial-llm/sofa01.png" alt="Reconstructed sofa" loading="lazy"><figcaption>Reconstructed sofa</figcaption></figure>
+      </div>
+
+      <h2>From a click to a 3D object</h2>
+      <p>
+        Users can also click on an object in a panorama. SAM 2 segments it in the image, the point cloud is projected into the panorama using the camera pose, and the points inside the mask are clustered to find the object.
+      </p>
+      <figure>
+        <video controls preload="metadata" src="/videos/spatial-llm/SAM23D_viewer.mp4" width="1920" height="1080"></video>
+        <figcaption>Selecting a cabinet and a door in the panorama and opening them in 3D</figcaption>
+      </figure>
+      <figure><img src="/images/projects/spatial-llm/results_cluster_selection.png" alt="The cluster chosen for one object (red) among the points inside the mask" loading="lazy"><figcaption>The cluster chosen for one object (red) among the points inside the mask</figcaption></figure>
+    </main>
+  </body>
+</html>

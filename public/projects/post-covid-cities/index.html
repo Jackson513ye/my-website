@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Post-COVID Cities: Understanding New Dynamics of Travel Behaviour and Activities</title>
+    <meta name="author" content="Hongyu Ye">
+    <meta name="description" content="A working paper on how travel in Hong Kong changed after COVID-19, based on Twitter data.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="canonical" href="https://www.redfish.space/projects/post-covid-cities">
+    <meta property="og:title" content="Post-COVID Cities: Understanding New Dynamics of Travel Behaviour and Activities">
+    <meta property="og:description" content="A working paper on how travel in Hong Kong changed after COVID-19, based on Twitter data.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.redfish.space/projects/post-covid-cities">
+    <meta property="og:image" content="https://www.redfish.space/images/home/me-square.jpg">
+    <link rel="icon" href="/favicons/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg">
+    <link rel="apple-touch-icon" href="/favicons/apple-touch-icon.png">
+    <link rel="stylesheet" href="/stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page article">
+      <h1>Post-COVID Cities: Understanding New Dynamics of Travel Behaviour and Activities</h1>
+      <p>
+        Hongyu Ye and <a href="https://myweb.cuhk.edu.cn/shuliluo/Home/Index">Shuli Luo</a>, The Chinese University of Hong Kong, Shenzhen. Working paper, June to October 2024.
+      </p>
+      <p><a href="/files/postcovidcities.pdf">Paper</a></p>
+
+      <p>
+        How did travel in Hong Kong change after COVID-19? Travel surveys are slow and expensive, so we used geotagged tweets from before the pandemic (July to December 2019) and from July to September 2022. Trips for work and entertainment fell, and trips for healthcare rose.
+      </p>
+
+      <h2>Data</h2>
+      <p>
+        We started with 284,656 tweets from 2019 and 37,484 from 2022. After cleaning, 17,568 and 12,575 were left. Each tweet was matched to the nearest of about 250,000 points of interest, and dropped if that was more than 50 metres away.
+      </p>
+      <figure><img src="/images/projects/post-covid-cities/figure5-data-framework.png" alt="Data sources and processing" loading="lazy"><figcaption>Data sources and processing</figcaption></figure>
+
+      <h2>Method</h2>
+      <p>
+        Many accounts are bots that post advertisements. We removed them with a support vector machine, which reached 94% accuracy.
+      </p>
+      <figure><img src="/images/projects/post-covid-cities/figure8-svm-results.png" alt="Bot detection: human users in brown, suspected bots in yellow" loading="lazy"><figcaption>Bot detection: human users in brown, suspected bots in yellow</figcaption></figure>
+
+      <p>
+        We then described each tweet by the type of place, the hour and the day of the week, and used Latent Dirichlet Allocation to find common travel patterns. Perplexity was lowest with six topics.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Pattern</th><th>Activity</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Working</td></tr>
+            <tr><td>2</td><td>Shopping and catering</td></tr>
+            <tr><td>3</td><td>Home and accommodation</td></tr>
+            <tr><td>4</td><td>Tourism and leisure</td></tr>
+            <tr><td>5</td><td>Medical treatment</td></tr>
+            <tr><td>6</td><td>Life services</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Results</h2>
+      <p>
+        Entertainment travel fell more than work travel, possibly because it is optional. Healthcare travel rose.
+      </p>
+      <p>
+        The changes were similar across the five districts we studied. Healthcare travel grew most in Central and Western District, possibly because of its medical facilities.
+      </p>
+      <figure><img src="/images/projects/post-covid-cities/figure12-spatial-patterns.png" alt="Changes in travel patterns by district" loading="lazy"><figcaption>Changes in travel patterns by district</figcaption></figure>
+    </main>
+  </body>
+</html>
